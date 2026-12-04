@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+  <value>
+    <dictionary>
+      <entry name="application">
+        <dictionary>
+          <entry name="version_major">
+            <number>1</number>
+          </entry>
+          <entry name="version_minor">
+            <number>4</number>
+          </entry>
+        </dictionary>
+      </entry>
+      <entry name="logging">
+        <dictionary>
+          <entry name="enabled">
+            <number>1</number>
+          </entry>
+          <entry name="levels">
+            <array>
+              <item>
+                <number>1</number>
+              </item>
+              <item>
+                <number>2</number>
+              </item>
+              <item>
+                <number>4</number>
+              </item>
+            </array>
+          </entry>
+        </dictionary>
+      </entry>
+      <entry name="connection">
+        <dictionary>
+          <entry name="retry_count">
+            <number>3</number>
+          </entry>
+          <entry name="timeout_ms">
+            <number>1000</number>
+          </entry>
+        </dictionary>
+      </entry>
+    </dictionary>
+  </value>
+</config>

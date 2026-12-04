@@ -1,0 +1,17 @@
+Три примера из разных предметных областей
+1. Игровая конфигурация
+examples/game_config.conf
+
+2. Сетевая конфигурация
+examples/network_config.conf
+
+3. Конфигурация приложения
+examples/application_config.conf
+
+nested.conf   - проверка вложенности
+comments.conf - Однострочные комментарии C
+numbers.conf  - Двоичные числа 0b и 0B
+arrays.conf   - Массивы list(...)
+dictionaries.conf - Словари {...}
+constants.conf    - Объявление let, Вычисление [имя]
+nested.conf, arrays.conf, constants.conf - Вложенные конструкции
